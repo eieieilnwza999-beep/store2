@@ -42,7 +42,7 @@ $result = $conn->query($sql);
 </head>
 <body>
 
-    <h2 class="page-header">📋 รายการสั่งซื้อถุงคลุมดินทั้งหมด</h2>
+    <h2 class="page-header">📋 รายการสั่งซื้อถุงเพาะช่ำทั้งหมด</h2>
 
     <table>
         <tr>
